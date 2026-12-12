@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- pages -->
+  <path d="M120 64 H 420 Q 436 64 436 80 V 440 Q 436 456 420 456 H 120 Z" fill="#F4EFE3" stroke="#6B5B45" stroke-width="10"/>
+  <g stroke="#CFC4AE" stroke-width="6">
+    <line x1="410" y1="104" x2="410" y2="420"/>
+    <line x1="392" y1="104" x2="392" y2="420"/>
+  </g>
+  <!-- cover -->
+  <path d="M96 48 H 380 Q 400 48 400 68 V 424 Q 400 444 380 444 H 96 Q 76 444 76 424 V 68 Q 76 48 96 48 Z" fill="#B23A3A"/>
+  <!-- spine -->
+  <path d="M96 48 H 136 V 444 H 96 Q 76 444 76 424 V 68 Q 76 48 96 48 Z" fill="#8E2A2A"/>
+  <!-- title plate -->
+  <rect x="176" y="120" width="184" height="96" rx="10" fill="#F4EFE3"/>
+  <g stroke="#B23A3A" stroke-width="10" stroke-linecap="round">
+    <line x1="204" y1="152" x2="332" y2="152"/>
+    <line x1="204" y1="184" x2="300" y2="184"/>
+  </g>
+  <!-- bookmark ribbon -->
+  <path d="M320 444 V 492 L 340 474 L 360 492 V 444 Z" fill="#E0B341"/>
+</svg>
